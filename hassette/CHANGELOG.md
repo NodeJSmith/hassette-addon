@@ -3,6 +3,10 @@
 Each version matches a [hassette release](https://github.com/NodeJSmith/hassette/releases) of the same
 number. See its release notes for what changed.
 
+## 0.73.0
+
+- [hassette 0.73.0 release notes](https://github.com/NodeJSmith/hassette/releases/tag/v0.73.0)
+
 ## 0.72.0
 
 - [hassette 0.72.0 release notes](https://github.com/NodeJSmith/hassette/releases/tag/v0.72.0)
