@@ -40,7 +40,7 @@ discovery:
 # Hot backups carry a consistent snapshot of each owned-state database (hassette-state.snapshot.db, and
 # store.snapshot.db in each app's store folder) that backup_pre writes beside it; the live owned files, the telemetry
 # DB and the uv cache stay out. Supervisor matches each pattern at any depth in both /data and the config folder.
-# hassette mirrors this list in tests/unit/core/test_database_snapshot.py (ADDON_BACKUP_EXCLUDE), which pins that it
+# hassette mirrors this list in tests/unit/core/test_owned_state_snapshot.py (ADDON_BACKUP_EXCLUDE), which pins that it
 # never excludes a snapshot; keep the two in sync (hassette design/specs/167-addon-state-in-config, D5).
 backup_pre: /app/docker/addon/backup_pre.sh
 backup_exclude:
@@ -48,6 +48,8 @@ backup_exclude:
   - hassette.db
   - hassette.db-wal
   - hassette.db-shm
+  - hassette.db.set-aside
+  - hassette.db.set-aside-wal
   - hassette-state.db
   - hassette-state.db-wal
   - hassette-state.db-shm
