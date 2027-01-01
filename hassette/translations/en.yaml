@@ -11,4 +11,4 @@ configuration:
       (for example "requests" or "httpx>=0.27"). URL and VCS specifiers are
       not supported; use a uv.lock project instead.
 network:
-  8126/tcp: Direct web UI and API (token login)
+  8126/tcp: Direct web UI and API (Hassette login)

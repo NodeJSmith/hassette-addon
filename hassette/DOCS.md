@@ -25,7 +25,7 @@ If you use the [Hassette integration](https://github.com/NodeJSmith/hass-hassett
 - [Setup](https://hassette.readthedocs.io/en/stable/pages/getting-started/addon/): install, first app,
   pairing the integration
 - [Configuration](https://hassette.readthedocs.io/en/stable/pages/getting-started/addon/configuration/):
-  options, files, settings the add-on owns, Python packages, the direct port, the web API token
+  options, files, settings the add-on owns, Python packages, the direct port, the account and API tokens
 - [Watchdog, Backups & Troubleshooting](https://hassette.readthedocs.io/en/stable/pages/getting-started/addon/operating/)
 
 Report problems at <https://github.com/NodeJSmith/hassette/issues>. Include the add-on's log.
